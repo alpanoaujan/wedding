@@ -1,0 +1,167 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #fffaf2;
+  color: #333;
+}
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+  url('gallery1.jpg') center/cover;
+}
+
+.hero-overlay {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.light {
+  background: #fdf6e3;
+}
+
+h2 {
+  color: #c9a24d;
+}
+
+.couple {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card img {
+  width: 220px;
+  border-radius: 50%;
+  border: 6px solid #c9a24d;
+}
+
+/* ===== COUNTDOWN FINAL (FIX SESUAI PERMINTAAN TERAKHIR) ===== */
+.countdown {
+  background: #c9a24d;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* posisi timer dibenerin pakai spacing */
+.timer-wrapper {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+
+  margin-top: 10px; /* ini yang bikin posisi jadi balance */
+}
+
+/* box timer */
+.time-box {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(6px);
+  padding: 15px 20px;
+  border-radius: 12px;
+  min-width: 70px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.time-box:hover {
+  transform: translateY(-3px);
+}
+
+/* angka */
+.time-box span {
+  display: block;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+/* label */
+.time-box small {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.event-box {
+  max-width: 500px;
+  margin: auto;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 25px;
+  background: #c9a24d;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.rundown {
+  list-style: none;
+  padding: 0;
+}
+
+.rundown li {
+  padding: 8px;
+}
+
+iframe {
+  width: 100%;
+  height: 300px;
+  border: none;
+  margin: 20px 0;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+  gap: 15px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.guestbook {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea, select {
+  padding: 10px;
+}
+
+button {
+  padding: 12px;
+  background: #c9a24d;
+  border: none;
+  color: white;
+}
+
+footer {
+  background: #222;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
